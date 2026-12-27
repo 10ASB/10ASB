@@ -1,204 +1,55 @@
-<div align="center">
+<img align="right" width="30%" alt="ASB multiverse artwork" src="https://github.com/user-attachments/assets/4036581a-e364-4778-9600-36f538310272">
 
-<img width="5120" height="2880" alt="IMG-20261011-WA0007 jpg" src="https://github.com/user-attachments/assets/4036581a-e364-4778-9600-36f538310272" />
+# Akshay S Bharadwaj
 
- 
+**AI & ML engineering student · University of Mysore · Mysuru, India**
 
-#  (* ￣︿￣)   
-    AKSHAY S BHARADWAJ
-### AI & ML ENGINEERING • MULTIVERSE BUILDER • VARIANT IN PROGRESS
+I build computer vision and language applications in Python. I’m especially interested in how to test a model before someone relies on its predictions.
 
-**One developer. Infinite timelines.**
+[Portfolio](https://expressive-case-creator.lovable.app/) · [20-day AI/ML guide](https://github.com/10ASB/intern-akshay-aiml/blob/main/PRACTICALS.md) · [All repositories](https://github.com/10ASB?tab=repositories)
 
-[![GitHub](https://img.shields.io/badge/OPEN_GITHUB-111827?style=for-the-badge&logo=github&logoColor=white)](https://github.com/10ASB)
-[![Portfolio](https://img.shields.io/badge/ENTER_MY_PORTFOLIO-7B2CBF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://expressive-case-creator.lovable.app)
-[![AI & ML](https://img.shields.io/badge/CORE_MISSION-AI%20%26%20ML-ED1D24?style=for-the-badge)](https://github.com/10ASB)
+<br clear="right">
 
-</div>
+## Glass bottle defect detection
 
----
+**Can a model spot damage when it has only seen good glass bottles?**
 
-## 🌀 THE ORIGIN FILE
+I used a pretrained ResNet18 to compare small regions of each image with the same locations in 169 defect-free examples. I used another 40 good images to set the threshold before scoring the official MVTec AD test set.
 
-> **VARIANT:** ASB-10  
-> **IDENTITY:** Akshay S Bharadwaj   
-> **MISSION:** Build useful technology, one experiment at a time.
+The detector flagged **63 of 63 defective images** and cleared **20 of 20 good images**. Those results cover one set of aligned, top-down images. A different camera or lighting setup would need a fresh evaluation.
 
-AI & ML engineering student exploring intelligent systems, practical software, and interactive web experiences. This profile is my multiverse workshop: every repository is another experiment, every bug is another boss battle, and every shipped feature unlocks a new level. ⚡
+[Feature extraction](https://github.com/10ASB/day18-capstone-build) · [Evaluation and tests](https://github.com/10ASB/day19-capstone-evaluation) · [Streamlit dashboard and results](https://github.com/10ASB/day20-final-demo)
 
-## 🦸 THE TECH AVENGERS
+## More projects
 
-<div align="center">
+| Project | What I built | Explore |
+| --- | --- | --- |
+| **Delivery delay prediction** | A random forest behind a FastAPI endpoint. An integration test checks both prediction outcomes through Streamlit using synthetic orders. | [Code](https://github.com/10ASB/mini-project-1-build-polish-present) · [Test](https://github.com/10ASB/mini-project-1-build-polish-present/blob/main/check.py) |
+| **Question answering over local notes** | A FLAN-T5 demo that retrieves a relevant note and shows the source alongside the generated answer. | [Retrieval and generation](https://github.com/10ASB/day15-llm-embeddings-rag/blob/main/practical.py) |
+| **Network delay calculator** | An interactive way to explore transmission, propagation and processing delays along a network path. | [Live demo](https://delayclac.netlify.app/) · [Code](https://github.com/10ASB/delay-calculator) |
 
-![Python](https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JAVASCRIPT-F7DF1E?style=for-the-badge&logo=javascript&logoColor=111111)
-![Machine Learning](https://img.shields.io/badge/MACHINE_LEARNING-7B2CBF?style=for-the-badge)
-![Git](https://img.shields.io/badge/GIT-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)
+## AI & ML internship
 
-</div>
+Over four weeks at **Bluemind Solutions, Mysuru**, I worked on delivery prediction and visual inspection. I’ve since extended the exercises with reproducible experiments and automated tests.
 
-## 🚀 THE AVENGERS INITIATIVE — PROJECTS
+- Days 1–5 · [Foundations](https://github.com/10ASB/day04-linear-logistic-regression) — Train linear and logistic regression from scratch and compare them with scikit-learn.
+- Days 6–10 · [Model selection](https://github.com/10ASB/boosting-hyperparameter-tuning) — Compare boosting models and check how well their predicted probabilities match outcomes.
+- Days 11–15 · [Deep learning](https://github.com/10ASB/day11-neural-networks-from-scratch) — Check backpropagation numerically, then train models in PyTorch.
+- Days 16–20 · [Deployment and monitoring](https://github.com/10ASB/day16-model-deployment) — Test a containerized API, [audit five warehouse zones](https://github.com/10ASB/day17-mlops-responsible-ai) and evaluate the glass bottle detector.
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🧠 J.A.R.V.I.S. // CHATBOT
-*Inspired by Stark's AI lab*
-
-A Python desktop chatbot with conversational commands, jokes, fun facts, date/time utilities, and weather support.
-
-**Tech:** Python · Tkinter
-
-[**⟶ View repository**](https://github.com/10ASB/AI-CHAT-BOT)
-
-</td>
-<td width="50%" valign="top">
-
-### 🌀 NETWORK DELAY CALCULATOR
-*Navigate the network dimension*
-
-An interactive tool for understanding transmission, propagation, and processing delays along a network path.
-
-[**⟶ Launch live demo**](https://delayclac.netlify.app/)
-
-[View repository](https://github.com/10ASB/delay-calculator)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🛡️ C-LANG TRAINING ARC
-A collection of C programming exercises and practice programs.
-
-[**⟶ Explore C-lang**](https://github.com/10ASB/C-lang)
-
-</td>
-<td width="50%" valign="top">
-
-### ⚡ BASIC C // ORIGIN STORY
-Beginner-friendly examples for practising core programming concepts in C.
-
-[**⟶ Explore Basic C**](https://github.com/10ASB/Basic-C-lang)
-
-</td>
-</tr>
-</table>
-
-## 🤖 AI/ML INTERNSHIP — MISSION CONTROL
-
-<div align="center">
-
-### 🧪 FROM RAW DATA TO REAL-WORLD ML
-
-**Explore. Engineer. Train. Evaluate. Deploy. Repeat.**
-
-<img src="https://img.shields.io/badge/PHASE_01-DATA_FOUNDATIONS-1572B6?style=for-the-badge" alt="Data foundations"/>
-<img src="https://img.shields.io/badge/PHASE_02-CLASSICAL_ML-7B2CBF?style=for-the-badge" alt="Classical ML"/>
-<img src="https://img.shields.io/badge/PHASE_03-ENSEMBLES_%26_UNSUPERVISED-ED1D24?style=for-the-badge" alt="Ensembles and unsupervised learning"/>
-<img src="https://img.shields.io/badge/PHASE_04-END_TO_END_APP-238636?style=for-the-badge" alt="End-to-end application"/>
-
-</div>
-
-A hands-on journey through the AI/ML workflow—from inspecting datasets and building preprocessing pipelines to comparing models and developing a prediction application. Each card opens the corresponding project.
+[Browse all 20 exercises and setup instructions →](https://github.com/10ASB/intern-akshay-aiml/blob/main/PRACTICALS.md)
 
 <details>
-<summary><b>🧹 Phase 01 — Data Foundations & Evaluation</b> · Days 3–5</summary>
+<summary><strong>More from the multiverse</strong> · desktop apps and programming exercises</summary>
 
-| Mission | What it covers | Repository |
-|---|---|---|
-| **Day 3 · Data Workshop** | EDA, feature engineering, encoding, scaling and leakage-aware preprocessing | [Open project ↗](https://github.com/10ASB/day03-data-preprocessing-eda-feature-engineering) |
-| **Day 4 · Regression Lab** | Linear and logistic regression fundamentals | [Open project ↗](https://github.com/10ASB/day04-linear-logistic-regression) |
-| **Day 5 · Evaluation HQ** | Model metrics, validation and Mini-Project 1 kickoff | [Open project ↗](https://github.com/10ASB/day05-model-evaluation-mini-project-kickoff) |
+[Python desktop chatbot](https://github.com/10ASB/AI-CHAT-BOT) · [C exercises](https://github.com/10ASB/C-lang) · [C basics](https://github.com/10ASB/Basic-C-lang) · [Semester programs](https://github.com/10ASB/ALL-SEM-PROGRAM-)
 
 </details>
 
-<details>
-<summary><b>🌳 Phase 02 — Classical ML Models</b> · Days 6–7</summary>
+## 🕹️ ASB-10 · Contribution arcade
 
-| Mission | What it covers | Repository |
-|---|---|---|
-| **Day 6 · Model Arena** | KNN, Naive Bayes, SVM, decision boundaries and tuning | [Open project ↗](https://github.com/10ASB/Day-6) |
-| **Day 7 · Tree & Forest Lab** | Entropy, information gain, decision-tree depth and Random Forest feature importance | [Open project ↗](https://github.com/10ASB/Day-7) |
-
-</details>
-
-<details>
-<summary><b>🚀 Phase 03 — Boosting & Unsupervised Learning</b> · Days 8–9</summary>
-
-| Mission | What it covers | Repository |
-|---|---|---|
-| **Day 8 · Boosting Lab** | XGBoost hyperparameter search, Optuna trials and tuning-result analysis | [Open project ↗](https://github.com/10ASB/boosting-hyperparameter-tuning) |
-| **Day 9 · Pattern Discovery** | K-Means clustering, PCA, dimensionality reduction and t-SNE | [Open project ↗](https://github.com/10ASB/unsupervised-learning-dimensionality-reduction) |
-
-</details>
-
-<details open>
-<summary><b>🛠️ Phase 04 — Mini-Project 1: Delivery Delay Prediction</b> · Build & deploy</summary>
+![Animated GitHub contribution calendar for 10ASB](https://raw.githubusercontent.com/10ASB/10ASB/pacman-output/pacman-contribution-graph.svg)
 
 <div align="center">
-
-**PROJECT STATUS · IN PROGRESS**
-
-<img src="https://img.shields.io/badge/EDA_%26_PREPROCESSING-UNDER_DEVELOPMENT-DAA520?style=flat-square" alt="EDA and preprocessing"/>
-<img src="https://img.shields.io/badge/MODEL_TRAINING-VERIFYING-7B2CBF?style=flat-square" alt="Model training"/>
-<img src="https://img.shields.io/badge/FASTAPI_%2B_STREAMLIT-INTEGRATION-1572B6?style=flat-square" alt="FastAPI and Streamlit"/>
-
-</div>
-
-The project is being organized around a complete ML workflow: exploratory analysis, preprocessing, model training and evaluation, a FastAPI prediction endpoint, and a Streamlit interface. Performance claims and run status will be added after verification.
-
-**[Explore Mini-Project 1 ↗](https://github.com/10ASB/mini-project-1-build-polish-present)**
-
-</details>
-
-<div align="center">
-
-**⚡ The mission continues — new experiments, cleaner pipelines, better models.**
-
-</div>
-
-## 🧰 TOOLS & WORKFLOW
-
-Python · NumPy · Pandas · Matplotlib · Seaborn · scikit-learn · Jupyter · Git/GitHub · FastAPI · Streamlit · XGBoost · LightGBM · Optuna
-
-## 📡 MULTIVERSE ACTIVITY FEED
-
-The arcade workflow below generates a Pac-Man-style animation from your own contribution calendar and publishes it to the `pacman-output` branch. After the first workflow run succeeds, this section will display the generated animation.
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/10ASB/10ASB/pacman-output/pacman-contribution-graph.svg" alt="ASB-10 contribution arcade" width="100%">
-
-</div>
-
-## 📊 POWER LEVELS
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=10ASB&show_icons=true&hide_border=true&bg_color=10051F&title_color=FFB703&icon_color=ED1D24&text_color=FFFFFF&rank_icon=github" alt="GitHub statistics"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=10ASB&layout=compact&hide_border=true&bg_color=10051F&title_color=FFB703&text_color=FFFFFF" alt="Most used languages"/>
-
-
-
-</div>
-
-## 🌠 PORTALS TO OTHER REALMS
-
-<div align="center">
-
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-7B2CBF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://expressive-case-creator.lovable.app)
-[![Repositories](https://img.shields.io/badge/ALL_REPOSITORIES-ED1D24?style=for-the-badge&logo=github&logoColor=white)](https://github.com/10ASB?tab=repositories)
-
-### 💥 TO BE CONTINUED...
-
-*With great code comes great responsibility.*
-
-<sub>UNOFFICIAL MARVEL-INSPIRED FAN THEME · NOT AFFILIATED WITH MARVEL</sub>
-
+<sub>One developer. Infinite timelines. · Unofficial Marvel-inspired fan theme</sub>
 </div>
