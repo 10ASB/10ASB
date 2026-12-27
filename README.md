@@ -1,55 +1,90 @@
-<img align="right" width="30%" alt="ASB multiverse artwork" src="https://github.com/user-attachments/assets/4036581a-e364-4778-9600-36f538310272">
+<div align="center">
+
+<img width="100%" src="https://github.com/user-attachments/assets/4036581a-e364-4778-9600-36f538310272" alt="Spider-Man beside a caption that reads ‘I call it vibe coding. The compiler calls it a threat.’">
 
 # Akshay S Bharadwaj
 
-**AI & ML engineering student · University of Mysore · Mysuru, India**
+**🕸️ ASB-10 · AI & ML · MYSURU**
 
-I build computer vision and language applications in Python. I’m especially interested in how to test a model before someone relies on its predictions.
+*One developer. Infinite timelines.*
 
-[Portfolio](https://expressive-case-creator.lovable.app/) · [20-day AI/ML guide](https://github.com/10ASB/intern-akshay-aiml/blob/main/PRACTICALS.md) · [All repositories](https://github.com/10ASB?tab=repositories)
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-C62238?style=for-the-badge)](https://expressive-case-creator.lovable.app/)
+[![AI and ML labs](https://img.shields.io/badge/AI_%26_ML_LABS-6236A7?style=for-the-badge)](https://github.com/10ASB/intern-akshay-aiml/blob/main/PRACTICALS.md)
+[![Repositories](https://img.shields.io/badge/REPOSITORIES-184D93?style=for-the-badge)](https://github.com/10ASB?tab=repositories)
 
-<br clear="right">
+</div>
 
-## Glass bottle defect detection
+I study AI & ML engineering at the **University of Mysore**. I build tools that inspect images, answer questions and make predictions. I also write tests to find out where they break.
 
-**Can a model spot damage when it has only seen good glass bottles?**
+## 🔴 Featured mission · Glass bottle inspection
 
-I used a pretrained ResNet18 to compare small regions of each image with the same locations in 169 defect-free examples. I used another 40 good images to set the threshold before scoring the official MVTec AD test set.
+**Can a model spot a defect if we only show it good glass bottles?**
 
-The detector flagged **63 of 63 defective images** and cleared **20 of 20 good images**. Those results cover one set of aligned, top-down images. A different camera or lighting setup would need a fresh evaluation.
+I used ResNet18 to compare each region of a glass bottle with the same spot in 169 good examples. Another 40 good images helped me decide how much variation to allow.
 
-[Feature extraction](https://github.com/10ASB/day18-capstone-build) · [Evaluation and tests](https://github.com/10ASB/day19-capstone-evaluation) · [Streamlit dashboard and results](https://github.com/10ASB/day20-final-demo)
+| MVTec AD test set | Result |
+| :--- | ---: |
+| Defective images flagged | **63 / 63** |
+| Good images cleared | **20 / 20** |
 
-## More projects
+All 83 images came from one top-down setup. I’d test again before using the detector with a different camera or lighting.
 
-| Project | What I built | Explore |
-| --- | --- | --- |
-| **Delivery delay prediction** | A random forest behind a FastAPI endpoint. An integration test checks both prediction outcomes through Streamlit using synthetic orders. | [Code](https://github.com/10ASB/mini-project-1-build-polish-present) · [Test](https://github.com/10ASB/mini-project-1-build-polish-present/blob/main/check.py) |
-| **Question answering over local notes** | A FLAN-T5 demo that retrieves a relevant note and shows the source alongside the generated answer. | [Retrieval and generation](https://github.com/10ASB/day15-llm-embeddings-rag/blob/main/practical.py) |
-| **Network delay calculator** | An interactive way to explore transmission, propagation and processing delays along a network path. | [Live demo](https://delayclac.netlify.app/) · [Code](https://github.com/10ASB/delay-calculator) |
+[Extract features](https://github.com/10ASB/day18-capstone-build) &nbsp; → &nbsp; [Evaluate predictions](https://github.com/10ASB/day19-capstone-evaluation) &nbsp; → &nbsp; [Run the dashboard](https://github.com/10ASB/day20-final-demo)
 
-## AI & ML internship
+## 🟣 Across the multiverse
 
-Over four weeks at **Bluemind Solutions, Mysuru**, I worked on delivery prediction and visual inspection. I’ve since extended the exercises with reproducible experiments and automated tests.
+### 📦 Delivery delay prediction
 
-- Days 1–5 · [Foundations](https://github.com/10ASB/day04-linear-logistic-regression) — Train linear and logistic regression from scratch and compare them with scikit-learn.
-- Days 6–10 · [Model selection](https://github.com/10ASB/boosting-hyperparameter-tuning) — Compare boosting models and check how well their predicted probabilities match outcomes.
-- Days 11–15 · [Deep learning](https://github.com/10ASB/day11-neural-networks-from-scratch) — Check backpropagation numerically, then train models in PyTorch.
-- Days 16–20 · [Deployment and monitoring](https://github.com/10ASB/day16-model-deployment) — Test a containerized API, [audit five warehouse zones](https://github.com/10ASB/day17-mlops-responsible-ai) and evaluate the glass bottle detector.
+A random forest predicts whether an order will arrive late. I tested both outcomes through the Streamlit interface and FastAPI using synthetic orders.
 
-[Browse all 20 exercises and setup instructions →](https://github.com/10ASB/intern-akshay-aiml/blob/main/PRACTICALS.md)
+[Explore the project](https://github.com/10ASB/mini-project-1-build-polish-present) · [See the integration test](https://github.com/10ASB/mini-project-1-build-polish-present/blob/main/check.py)
+
+### 🧠 Ask my notes
+
+A local FLAN-T5 model finds a relevant note and answers a question. It shows the source beside the answer so you can check it yourself.
+
+[Read the retrieval code](https://github.com/10ASB/day15-llm-embeddings-rag/blob/main/practical.py) · [Explore the language lab](https://github.com/10ASB/day14-nlp-transformers)
+
+### ⚡ Network delay calculator
+
+Change the network path and see how transmission, propagation and processing time add up.
+
+[Try the live calculator](https://delayclac.netlify.app/) · [View the code](https://github.com/10ASB/delay-calculator)
+
+## 🔵 Mission control · 20 days of AI & ML
+
+During my four-week internship at **Bluemind Solutions, Mysuru**, I worked on delivery prediction and visual inspection. I’ve since added experiments and automated tests to the labs.
+
+| Days | Inside the lab |
+| --- | --- |
+| 01–05 | [Build regression models from scratch](https://github.com/10ASB/day04-linear-logistic-regression) |
+| 06–10 | [Compare and tune boosting models](https://github.com/10ASB/boosting-hyperparameter-tuning) |
+| 11–15 | [Check neural network gradients](https://github.com/10ASB/day11-neural-networks-from-scratch) |
+| 16–20 | [Deploy with Docker](https://github.com/10ASB/day16-model-deployment) · [Audit five warehouse zones](https://github.com/10ASB/day17-mlops-responsible-ai) |
+
+**[Open all 20 labs and setup instructions →](https://github.com/10ASB/intern-akshay-aiml/blob/main/PRACTICALS.md)**
 
 <details>
-<summary><strong>More from the multiverse</strong> · desktop apps and programming exercises</summary>
+<summary><b>🗃️ Origin stories</b> · My earlier projects</summary>
 
-[Python desktop chatbot](https://github.com/10ASB/AI-CHAT-BOT) · [C exercises](https://github.com/10ASB/C-lang) · [C basics](https://github.com/10ASB/Basic-C-lang) · [Semester programs](https://github.com/10ASB/ALL-SEM-PROGRAM-)
+[Desktop chatbot](https://github.com/10ASB/AI-CHAT-BOT) · [C basics](https://github.com/10ASB/Basic-C-lang) · [C exercises](https://github.com/10ASB/C-lang) · [Semester programs](https://github.com/10ASB/ALL-SEM-PROGRAM-)
 
 </details>
 
-## 🕹️ ASB-10 · Contribution arcade
-
-![Animated GitHub contribution calendar for 10ASB](https://raw.githubusercontent.com/10ASB/10ASB/pacman-output/pacman-contribution-graph.svg)
+---
 
 <div align="center">
-<sub>One developer. Infinite timelines. · Unofficial Marvel-inspired fan theme</sub>
+
+### 🛠️ My toolkit
+
+<img width="420" src="https://skillicons.dev/icons?i=python,pytorch,sklearn,fastapi,docker,git,js,html,css&amp;perline=9" alt="Python, PyTorch, scikit-learn, FastAPI, Docker, Git, JavaScript, HTML and CSS">
+
+### 🕹️ Contribution arcade
+
+<img width="100%" src="https://raw.githubusercontent.com/10ASB/10ASB/pacman-output/pacman-contribution-graph.svg" alt="Animated contribution calendar for 10ASB">
+
+**🕸️ TO BE CONTINUED…**
+
+<sub>Unofficial Marvel-inspired fan theme · No affiliation with Marvel</sub>
+
 </div>
