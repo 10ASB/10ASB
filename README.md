@@ -33,6 +33,18 @@ All 83 images came from one top-down setup. I’d test again before using the de
 
 ## 🟣 Across the multiverse
 
+### 📧 Spam Mail AI
+
+Try the same message in two classifiers. The browser demo uses 16 examples and keeps the text on your device. The Python version learns from a CSV and checks for conflicting labels before training.
+
+[Explore Spam Mail AI](https://github.com/10ASB/spam-mail-ai) · [See the browser tests](https://github.com/10ASB/spam-mail-ai/blob/main/tests/browser.test.cjs)
+
+### 🎬 MIMIC
+
+Two short portrait videos, with the original audio.
+
+[Open the 40-second video](https://github.com/10ASB/MIMIC/blob/main/videos/mimic-01.mp4) · [Open the 42-second video](https://github.com/10ASB/MIMIC/blob/main/videos/mimic-02.mp4)
+
 ### 📦 Delivery delay prediction
 
 A random forest predicts whether an order will arrive late. I tested both outcomes through the Streamlit interface and FastAPI using synthetic orders.
